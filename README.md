@@ -1,6 +1,6 @@
 # Hi, I'm JustWastingTime 👋
 
-I make games and build tools for the Umamusume community.
+I make games (and stuff for the Umamusume community).
 
 🌐 **Everything in one place:** [justwastingtime.github.io](https://justwastingtime.github.io)
 
