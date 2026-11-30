@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm JustWastingTime 👋
 
-<!--
-**JustWastingTime/JustWastingTime** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I make games and build tools for the Umamusume community.
 
-Here are some ideas to get you started:
+🌐 **Everything in one place:** [justwastingtime.github.io](https://justwastingtime.github.io)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🎮 Games
+
+| Game | Where | |
+| --- | --- | --- |
+| **Bottom Dwellers** | [Steam](https://store.steampowered.com/app/3762300/) | A cozy little aquarium that sits at the bottom of your screen |
+| **Uma Survivors** | [itch.io](https://justwastingtime.itch.io) · [Wiki](https://justwastingtime.github.io/UmaSurvivors-Wiki/) | A survivors-like starring umas |
+| **Spacing Out** | Coming soon | 🤫 Work in progress |
+
+More games and jam entries are on my [itch.io page](https://justwastingtime.itch.io).
+
+### 🐴 Main projects
+
+| Project | Links | |
+| --- | --- | --- |
+| **TazunaBot** | [Repo](https://github.com/JustWastingTime/TazunaDiscordBot) · [Discord](https://discord.gg/5BW4gSUVSz) | A Discord bot for looking up umas, skills, support cards, races and Champion's Meetings |
+| **Dust Bunny Dashboard** | [Repo](https://github.com/JustWastingTime/DustBunnyDashboard) | Performance dashboard, applications and tournament tools for the Bunny clubs |
+| **Club Clash Picker** | [Site](https://justwastingtime.github.io/Club-Clash-Picker/) · [Repo](https://github.com/JustWastingTime/Club-Clash-Picker) | Plan club clash rosters. Players claim umas and the whole board is shared as one link |
+| **Trophy Tracker** | [Site](https://justwastingtime.github.io/TrophyTracker/) · [Repo](https://github.com/JustWastingTime/TrophyTracker) | Track graded career races toward the Completionist title |
+| **Uma Survivors Wiki** | [Site](https://justwastingtime.github.io/UmaSurvivors-Wiki/) · [Repo](https://github.com/JustWastingTime/UmaSurvivors-Wiki) | Umas, weapons, equipment, skills and evolutions, taken from the game's own data |
+
+### 🧰 Smaller projects
+
+- **[TazunaTools](https://github.com/JustWastingTime/TazunaTools)** ([site](https://justwastingtime.github.io/TazunaTools/)): a utility kit with a skill-condition converter, event formatter, image cropper, wheelspin and skill visualizer
+- **[Bunny Invitational 2](https://github.com/JustWastingTime/Bunny-Invitational-2)**: a tournament site with a staff desk and an OBS overlay
+
+---
+
+☕ If TazunaBot helps you, you can [support its hosting on Ko-fi](https://ko-fi.com/K3K5C7U3C).
