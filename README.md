@@ -25,13 +25,14 @@ More games and jam entries are on my [itch.io page](https://justwastingtime.itch
 | **Club Clash Picker** | [Site](https://justwastingtime.github.io/Club-Clash-Picker/) · [Repo](https://github.com/JustWastingTime/Club-Clash-Picker) | Plan club clash rosters. Players claim umas and the whole board is shared as one link |
 | **Trophy Tracker** | [Site](https://justwastingtime.github.io/TrophyTracker/) · [Repo](https://github.com/JustWastingTime/TrophyTracker) | Track graded career races toward the Completionist title |
 | **Uma Survivors Wiki** | [Site](https://justwastingtime.github.io/UmaSurvivors-Wiki/) · [Repo](https://github.com/JustWastingTime/UmaSurvivors-Wiki) | Umas, weapons, equipment, skills and evolutions, taken from the game's own data |
+| **Hachimi Stitcher** | [Download](https://github.com/JustWastingTime/HachimiStitcher/releases/latest) · [Repo](https://github.com/JustWastingTime/HachimiStitcher) | A long-screenshot plugin for Hachimi Edge that scrolls a list in the game and stitches it into one tall PNG |
+| **BunnyCast** | [Download](https://github.com/JustWastingTime/BunnyCast/releases) · [Repo](https://github.com/JustWastingTime/BunnyCast) | A race overlay for uma streams with live standings, team colours and a race tracker, in-game through Hachimi Edge or as an OBS source |
 
 ### 🧰 Smaller projects
 
 - **[TazunaTools](https://github.com/JustWastingTime/TazunaTools)** ([site](https://justwastingtime.github.io/TazunaTools/)): a utility kit with a skill-condition converter, event formatter, image cropper, wheelspin and skill visualizer
-- **[Hachimi Stitcher](https://github.com/JustWastingTime/HachimiStitcher)** ([download](https://github.com/JustWastingTime/HachimiStitcher/releases/latest)): a long-screenshot plugin for Hachimi Edge that scrolls a list in the game and stitches it into one tall PNG
 - **[Bunny Invitational](https://github.com/JustWastingTime/Bunny-Invitational)** ([scoreboard](https://justwastingtime.github.io/Bunny-Invitational/)): an OBS overlay, operator dashboard and public scoreboard for 3v3v3 club matches
-- **[Bunny Invitational 2](https://github.com/JustWastingTime/Bunny-Invitational-2)**: a tournament site with a staff desk and an OBS overlay
+- **[Bunny Invitational 2](https://github.com/JustWastingTime/Bunny-Invitational-2)** ([scoreboard](https://bunnyinvitational.duckdns.org/)): a tournament site with a staff desk and an OBS overlay
 
 ---
 
