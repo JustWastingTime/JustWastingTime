@@ -1,6 +1,6 @@
 # Hi, I'm JustWastingTime 👋
 
-I make games (and stuff for the Umamusume community).
+I make games and build tools for the Umamusume community.
 
 🌐 **Everything in one place:** [justwastingtime.github.io](https://justwastingtime.github.io)
 
@@ -29,6 +29,8 @@ More games and jam entries are on my [itch.io page](https://justwastingtime.itch
 ### 🧰 Smaller projects
 
 - **[TazunaTools](https://github.com/JustWastingTime/TazunaTools)** ([site](https://justwastingtime.github.io/TazunaTools/)): a utility kit with a skill-condition converter, event formatter, image cropper, wheelspin and skill visualizer
+- **[Hachimi Stitcher](https://github.com/JustWastingTime/HachimiStitcher)** ([download](https://github.com/JustWastingTime/HachimiStitcher/releases/latest)): a long-screenshot plugin for Hachimi Edge that scrolls a list in the game and stitches it into one tall PNG
+- **[Bunny Invitational](https://github.com/JustWastingTime/Bunny-Invitational)** ([scoreboard](https://justwastingtime.github.io/Bunny-Invitational/)): an OBS overlay, operator dashboard and public scoreboard for 3v3v3 club matches
 - **[Bunny Invitational 2](https://github.com/JustWastingTime/Bunny-Invitational-2)**: a tournament site with a staff desk and an OBS overlay
 
 ---
