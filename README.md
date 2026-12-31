@@ -26,7 +26,8 @@ More games and jam entries are on my [itch.io page](https://justwastingtime.itch
 | **Trophy Tracker** | [Site](https://justwastingtime.github.io/TrophyTracker/) · [Repo](https://github.com/JustWastingTime/TrophyTracker) | Track graded career races toward the Completionist title |
 | **Uma Survivors Wiki** | [Site](https://justwastingtime.github.io/UmaSurvivors-Wiki/) · [Repo](https://github.com/JustWastingTime/UmaSurvivors-Wiki) | Umas, weapons, equipment, skills and evolutions, taken from the game's own data |
 | **Hachimi Stitcher** | [Download](https://github.com/JustWastingTime/HachimiStitcher/releases/latest) · [Repo](https://github.com/JustWastingTime/HachimiStitcher) | A long-screenshot plugin for Hachimi Edge that scrolls a list in the game and stitches it into one tall PNG |
-| **BunnyCast** | [Download](https://github.com/JustWastingTime/BunnyCast/releases) · [Repo](https://github.com/JustWastingTime/BunnyCast) | A race overlay for uma streams with live standings, team colours and a race tracker, in-game through Hachimi Edge or as an OBS source |
+| **BunnyCast** | [Download](https://github.com/JustWastingTime/BunnyCast/releases) · [Repo](https://github.com/JustWastingTime/BunnyCast) | A race overlay plugin for Hachimi Edge with live standings, team colours and a race tracker, shown in the game or as an OBS source |
+| **ParentAuditor** | [Download](https://github.com/JustWastingTime/ParentAuditor/releases/latest) · [Repo](https://github.com/JustWastingTime/ParentAuditor) | A plugin for Hachimi Edge that scores your veteran umas as parents and badges the weak ones, so it's easy to decide who to transfer |
 
 ### 🧰 Smaller projects
 
