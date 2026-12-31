@@ -21,7 +21,7 @@ More games and jam entries are on my [itch.io page](https://justwastingtime.itch
 | Project | Links | |
 | --- | --- | --- |
 | **TazunaBot** | [Repo](https://github.com/JustWastingTime/TazunaDiscordBot) · [Discord](https://discord.gg/5BW4gSUVSz) | A Discord bot for looking up umas, skills, support cards, races and Champion's Meetings |
-| **Dust Bunny Dashboard** | [Repo](https://github.com/JustWastingTime/DustBunnyDashboard) | Performance dashboard, applications and tournament tools for the Bunny clubs |
+| **Dust Bunny Dashboard** | [Site](https://tazunadash.duckdns.org/g/buns) · [Repo](https://github.com/JustWastingTime/DustBunnyDashboard) | Performance dashboard, applications and tournament tools for the Bunny clubs |
 | **Club Clash Picker** | [Site](https://justwastingtime.github.io/Club-Clash-Picker/) · [Repo](https://github.com/JustWastingTime/Club-Clash-Picker) | Plan club clash rosters. Players claim umas and the whole board is shared as one link |
 | **Trophy Tracker** | [Site](https://justwastingtime.github.io/TrophyTracker/) · [Repo](https://github.com/JustWastingTime/TrophyTracker) | Track graded career races toward the Completionist title |
 | **Hachimi Stitcher** | [Download](https://github.com/JustWastingTime/HachimiStitcher/releases/latest) · [Repo](https://github.com/JustWastingTime/HachimiStitcher) | A long-screenshot plugin for Hachimi Edge that scrolls a list in the game and stitches it into one tall PNG |
